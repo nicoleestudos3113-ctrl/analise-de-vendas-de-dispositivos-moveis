@@ -81,7 +81,7 @@ O arquivo tratado (`data/processed/mobile_sales_data_tratado.csv`) é gerado ao 
 ## ▶️ Como executar
 
 ```bash
-git clone https://github.com/SEU_USUARIO/analise-de-vendas-de-dispositivos-moveis.git
+git clone https://github.com/nicoleestudos3113-ctrl/analise-de-vendas-de-dispositivos-moveis.git
 cd analise-de-vendas-de-dispositivos-moveis
 
 python -m venv .venv
@@ -99,4 +99,4 @@ jupyter notebook notebooks/analise_dados.ipynb
 
 ## 👤 Autor
 
-**SEU NOME** · [LinkedIn](https://www.linkedin.com/in/SEU_PERFIL) · [GitHub](https://github.com/SEU_USUARIO)
+Nicole S. Damaceno · [LinkedIn](https://www.linkedin.com/in/nicole-s-damaceno-182886363/)) · [GitHub] https://github.com/nicoleestudos3113-ctrl
