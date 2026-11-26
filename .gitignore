@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Dados gerados pelo notebook (podem ser recriados)
+data/processed/
+
+# Sistema
+.DS_Store
+Thumbs.db
