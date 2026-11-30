@@ -58,7 +58,8 @@ Removendo os 4 meses incompletos, o coeficiente de variação cai para **~4,3%**
 - **Nome:** *Mobiles & laptop Sales Data* (arquivo `mobile_sales_data.csv`), disponível no Kaggle.
 - **Conteúdo:** 50.000 linhas e 16 colunas simulando transações de venda de celulares e notebooks, com especificações, datas de entrada/despacho, cliente, região e quantidade.
 - **Origem dos dados:** gerados aleatoriamente (segundo a própria descrição do dataset).
-- **Link / autor / licença:** `<COLOQUE AQUI O LINK DO DATASET NO KAGGLE>`
+- **Link / autor / licença:** `(https://www.kaggle.com/datasets/vinothkannaece/mobiles-and-laptop-sales-data)`
+
 
 ## 🛠️ Tecnologias
 
@@ -97,6 +98,24 @@ jupyter notebook notebooks/analise_dados.ipynb
 - Dashboard interativo (Power BI ou Streamlit)
 - Aplicar o mesmo pipeline a um dataset real de vendas
 
+## 📊 Dashboard no Power BI
+
+Além da análise em Python, desenvolvi um **dashboard interativo no Power BI** (`Power BI analise de dispositivos.pbix`) para explorar os dados de forma visual.
+
+![Dashboard Power BI](images/dashboard_powerbi.png)
+
+**O que o dashboard apresenta:**
+
+- **KPIs:** valor total vendido (~28,3 bi), ticket médio (~102,5 mil) e quantidade vendida (276 mil unidades)
+- **Total vendido por mês:** gráfico de linhas da evolução das vendas
+- **Produtos vendidos:** proporção entre laptops e celulares (~50% cada)
+- **Vendido por região:** mapa com a distribuição geográfica
+- **Total vendido por marca:** ranking das 20 marcas em ordem decrescente
+- **Filtro por produto:** segmentação para alternar entre Laptop e Mobile Phone
+
+> ⚠️ **Nota de interpretação:** o eixo do gráfico mensal não começa em zero, o que faz pequenas oscilações parecerem grandes. Como mostra a análise em Python, a variação real é de apenas ~4% nos meses completos, sem sazonalidade. Os valores não têm moeda definida no dataset.
+
+**Como abrir:** baixe o arquivo `.pbix` e abra no Power BI Desktop.
 ## 👤 Autor
 
 Nicole S. Damaceno · [LinkedIn](https://www.linkedin.com/in/nicole-s-damaceno-182886363/)) · [GitHub] https://github.com/nicoleestudos3113-ctrl
